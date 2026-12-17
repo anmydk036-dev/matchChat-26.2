@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "mathchat",
+	"version": "${version}",
+	"name": "MathChat",
+	"description": "Type a math equation in chat (like 6 x 4?) and the answer is sent for you.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.mathchat.MathChatClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
